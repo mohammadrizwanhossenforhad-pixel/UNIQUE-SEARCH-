@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="UNIQUE SEARCH - Discover information across the web.">
   <title>UNIQUE SEARCH - Explore the World</title>
 
   <style>
@@ -62,6 +63,7 @@
     .search-area {
       max-width: 620px;
       margin: auto;
+      width: 100%;
     }
 
     .gcse-search {
@@ -74,14 +76,24 @@
       color: #70757a;
       font-size: 13px;
     }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 20px 5%;
+      }
+
+      main {
+        padding-top: 100px;
+      }
+    }
   </style>
 
-  <!-- Google Search integration -->
+  <!-- Google Search Integration -->
+  <script async
+    src="https://cse.google.com/cse.js?cx=6640d239b96844706">
+  </script>
 
-<script async
-src="https://cse.google.com/cse.js?cx=6640d239b96844706">
-</script>
-</head> 
+</head>
 
 <body>
 
@@ -91,7 +103,10 @@ src="https://cse.google.com/cse.js?cx=6640d239b96844706">
 
   <main>
     <h1>UNIQUE <span>SEARCH</span></h1>
-    <p class="subtitle">Discover Beyond Boundaries</p>
+
+    <p class="subtitle">
+      Discover Beyond Boundaries
+    </p>
 
     <div class="search-area">
       <div class="gcse-search"></div>
